@@ -6,6 +6,7 @@ import EditIcon from '@mui/icons-material/Edit'
 import DeleteIcon from '@mui/icons-material/Delete'
 import { Table } from './components/table'
 import { TablePlayground } from './components/table-playground'
+import { Layout } from './components/layout'
 
 type Order = {
   order: string
@@ -222,7 +223,7 @@ export const App = () => {
   console.log(JSON.stringify({ sorting, pagination, rowSelection }, null, 2))
 
   return (
-    <div>
+    <Layout title="My App">
       <Paper>
         <TablePlayground />
       </Paper>
@@ -299,6 +300,6 @@ export const App = () => {
           onRowSelectionChange={setRowSelection}
         />
       </Paper>
-    </div>
+    </Layout>
   )
 }
